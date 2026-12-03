@@ -6,12 +6,13 @@
 
 ## About Me
 
-- BCA graduate interested in software development and Java technologies.
-- Currently learning and working with Java, Spring Boot, JDBC, Hibernate, and SQL.
-- Passionate about developing real-world software applications.
-- Experienced in building Java-based applications and database-driven projects.
+BCA graduate with good knowledge of Core Java, JDBC, Hibernate, and SQL. Hands-on experience developing Java applications and working with MySQL through academic projects and Java Full Stack training.
+
+- Interested in developing real-world software applications.
+- Familiar with Spring Boot, REST APIs, and database management.
 - Continuously improving problem-solving and Data Structures & Algorithms skills.
-- Seeking opportunities as a Java Developer, Software Engineer, or Application Developer.
+- Enjoys learning new technologies and working in a team.
+- Seeking entry-level opportunities as a Software Engineer, Java Developer, or Application Developer.
 
 ---
 
@@ -23,29 +24,49 @@
 - JavaScript
 - Python
 
-### Frontend Development
+### Core Java
+- Object-Oriented Programming (OOP)
+- Collections Framework
+- Exception Handling
+- Interfaces
+- Generics
+- Lambda Expressions
+- Stream API
+- File Handling
+
+### Advanced Java
+- JDBC
+- CRUD Operations
+- PreparedStatement
+- ResultSet
+- Hibernate
+- Servlets
+- DAO Design Pattern
+
+### Web Technologies
 - HTML5
 - CSS3
 - JavaScript
 
-### Backend Development
-- Core Java
-- JDBC
-- Servlets
+### Frameworks & Technologies
 - Spring Boot
-- Hibernate
-
-### Database
-- MySQL
+- REST APIs
 - MongoDB
 - Firebase
+- OpenCV
 
-### Tools & Technologies
-- Git
-- GitHub
+### Databases
+- MySQL
+- Oracle SQL
+
+### Development Tools
 - Eclipse IDE
 - IntelliJ IDEA
 - VS Code
+- MySQL Workbench
+- Postman
+- Git
+- GitHub
 - Apache Tomcat
 - Maven
 
@@ -53,52 +74,82 @@
 
 ## Projects
 
-### 1. VoyaLock – Iris-Based Authentication System
-- Developed a biometric authentication system using iris recognition.
-- Implemented iris detection and feature matching using OpenCV.
-- Integrated Java, Spring Boot, Firebase Authentication, and MongoDB.
-- Worked on authentication and secure verification.
+### 1. BioLock – Iris-Scan Based Authentication
 
-**Technologies:** Java, Spring Boot, OpenCV, Firebase, MongoDB, JavaScript.
+**Technologies:** Java, Spring Boot, OpenCV, MongoDB, Firebase, HTML5, CSS3, JavaScript
+
+- Developed an iris-based authentication system using OpenCV for secure user verification.
+- Integrated Spring Boot, Firebase Authentication, and MongoDB to manage login and user data.
+- Implemented iris feature extraction using ORB and matching using BFMatcher to verify users and provide secure access.
 
 ### 2. AI Recruitment System
-- Developed a web-based recruitment management application.
-- Implemented separate HR and Candidate dashboards.
-- Includes job management, applications, interviews, notifications, offers, and reports.
-- Integrated database-driven functionality using Java Servlets and MySQL.
 
-**Technologies:** Java, Servlets, JDBC, MySQL, HTML, CSS, JavaScript.
+**Technologies:** Java, Servlets, JDBC, MySQL, HTML, CSS, JavaScript
 
-### 3. Infusion Management System
-- Developed a Java-based application for managing infusion-related information.
-- Implemented database connectivity and data management using JDBC.
-- Used DAO-based architecture for database operations.
+- Developed a web-based recruitment management system with separate HR and Candidate dashboards.
+- Implemented job management, candidate applications, interview scheduling, notifications, and offer management.
+- Developed reporting functionality to track recruitment activities.
+- Integrated MySQL for database-driven application management.
 
-**Technologies:** Core Java, JDBC, MySQL.
+### 3. Institution Management System
 
-### 4. Institution Management System
-- Developed a Java-based application for managing institutional information.
-- Implemented database operations using JDBC and DAO architecture.
+**Technologies:** Core Java, JDBC, MySQL, DAO Design Pattern
 
-**Technologies:** Java, JDBC, MySQL.
+- Developed a Java-based institution management system to manage students, courses, and enrollments.
+- Implemented DAO design pattern with separate DAO, DTO, and DAO implementation layers.
+- Integrated JDBC and MySQL to perform CRUD operations and manage student-course enrollment data.
+- Added a course recommendation and enrollment flow based on students' interests.
 
-### 5. Typing Speed Test
+### 4. Typing Speed Test
+
+**Technologies:** Java, Swing
+
 - Developed a Java Swing desktop application to measure typing speed and accuracy.
-- Displays typing performance based on user input.
+- Implemented typing performance calculations based on user input.
 
-**Technologies:** Java, Swing.
+### 5. Analog & Digital Clock
 
-### 6. Analog & Digital Clock
+**Technologies:** HTML, CSS, JavaScript
+
 - Developed a responsive web application featuring analog and digital clocks.
 - Implemented real-time clock functionality using JavaScript.
 
-**Technologies:** HTML, CSS, JavaScript.
+### 6. Personal Portfolio Website
 
-### 7. Personal Portfolio Website
-- Developed a personal portfolio to showcase technical skills, projects, and certifications.
+**Technologies:** HTML, CSS, JavaScript
+
+- Developed a personal portfolio website to showcase technical skills, projects, and certifications.
 - Designed a responsive interface to present professional information.
 
-**Technologies:** HTML, CSS, JavaScript.
+---
+
+## Education
+
+**Bachelor of Computer Applications (BCA)**
+
+Nallamuthu Gounder Mahalingam College, Pollachi  
+Bharathiar University  
+July 2023 – May 2026  
+CGPA: 7.8
+
+---
+
+## Internship & Training
+
+**Java Full Stack Development Trainee – QSpiders, Coimbatore**
+
+- Completed hands-on training in Core Java, SQL, JDBC, Hibernate, and Frontend technologies.
+- Developed Java applications using MySQL, CRUD operations, and the DAO design pattern through practical projects.
+
+---
+
+## Certifications
+
+- NPTEL – Object-Oriented Programming (Jan–Apr 2025)
+- IIT Bombay Spoken Tutorial – RDBMS (PostgreSQL), October 2024
+- IIT Bombay Spoken Tutorial – Git Training, March 2025
+- TestYantra – Crowd Beta Testing Project Completion Certificate (E-Commerce), June 2026
+- Paper Presentation – Web Development, Karpagam University, February 2025
 
 ---
 
@@ -115,10 +166,10 @@
 
 ## Contact
 
-- **Email:** amohammedadhil30@gmail.com
+- **Email:** [amohammedadhil30@gmail.com](mailto:amohammedadhil30@gmail.com)
 - **LinkedIn:** [Mohammed Adhil](https://www.linkedin.com/in/mohammedadhil30/)
 - **GitHub:** [MohammedAdhil2005](https://github.com/MohammedAdhil2005)
-- **Portfolio:** [Visit My Portfolio](https://mohammedadhil2005.github.io/Portfolio-Adhil/)
+- **Portfolio:** [Personal Portfolio](https://mohammedadhil2005.github.io/Portfolio-Adhil/)
 
 ---
 
